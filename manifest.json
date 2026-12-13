@@ -1,0 +1,27 @@
+{
+  "name": "クカイ｜俳句・短歌と句会",
+  "short_name": "クカイ",
+  "description": "俳句（5・7・5）・短歌（5・7・5・7・7）を書くと、よみがなから音数を数えて字余り・字足らずを色で表示。約250語の季語の辞書で季語と季節、季重なり・無季をチェック。句会は、生徒が自分の端末で句を書いてコード（QR）を先生に見せる→先生",
+  "id": "/kukai/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#4d7c0f",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
